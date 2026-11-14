@@ -2,6 +2,7 @@
 
 **Getting started**
 
+- [Installation](Installation)
 - [Getting started](Getting-Started)
 - [Terms](Terms)
 - [Examples](Examples)
